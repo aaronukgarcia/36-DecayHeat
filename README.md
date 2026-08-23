@@ -1,10 +1,10 @@
-# Self-Powered Decay Heat Removal for Nuclear Spent Fuel Pools
+﻿# Self-Powered Decay Heat Removal for Nuclear Spent Fuel Pools
 
 **A Feasibility Assessment of the SP-DHRS Triad Architecture for Indefinite Passive Cooling Under Extreme Grid Failure Scenarios, with Fleet-Wide Retrofit Analysis**
 
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-![Status: First Draft](https://img.shields.io/badge/Status-First_Draft-orange)
-![Version: 1.0b](https://img.shields.io/badge/Version-1.0b-blue)
+![Status: Final Draft](https://img.shields.io/badge/Status-Final_Draft-orange)
+![Version: 3.0](https://img.shields.io/badge/Version-3.0-blue)
 
 **Document ID:** AG-2026-0209-8432  
 **Date:** 09 February 2026  
@@ -14,7 +14,7 @@
 
 ## Abstract
 
-No country currently mandates passive cooling for nuclear spent fuel pools (SFPs). The U.S. nuclear fleet stores approximately 86,000 metric tonnes of spent fuel at 75 sites across 33 states, all dependent on active cooling systems vulnerable to prolonged grid failure. High-altitude electromagnetic pulse (EMP) and Carrington-class geomagnetic disturbance (GMD) events can simultaneously disable the electrical grid for months to years — far exceeding the coping assumptions of current regulatory frameworks such as FLEX and 10 CFR 50.155. Large power transformer replacement lead times have extended to 128–210 weeks (2.5–4 years), transforming what was once a days-long recovery problem into a potential multi-year blackout scenario.
+No country currently mandates passive cooling for nuclear spent fuel pools (SFPs). The U.S. nuclear fleet stores approximately 86,000 metric tonnes of spent fuel at 75 sites across 33 states, all dependent on active cooling systems vulnerable to prolonged grid failure. High-altitude electromagnetic pulse (EMP) and Carrington-class geomagnetic disturbance (GMD) events can simultaneously disable the electrical grid for months to years — far exceeding the coping assumptions of current regulatory frameworks such as FLEX and 10 CFR 50.155. Large power transformer replacement lead times have extended to 120–210 weeks (2.5–4 years), transforming what was once a days-long recovery problem into a potential multi-year blackout scenario.
 
 This paper presents the **SP-DHRS Triad**, a three-subsystem passive architecture that exploits the central insight that decay heat is simultaneously the hazard requiring mitigation and the energy source available to drive that mitigation. The Triad integrates: **(A)** Giffard-type steam injectors for emergency water inventory makeup, **(B)** saddle-loop ammonia thermosyphons for primary heat rejection via roof-mounted air-cooled condensers, and **(C)** Fluidyne liquid-piston Stirling pumps for pool destratification and mixing. The system contains zero semiconductors, requires zero electrical power, zero human intervention, and zero external logistics. It activates automatically through staged thermal triggers (wax-motor actuators and shape memory alloy springs) and self-regulates in proportion to cooling demand via inherent negative feedback.
 
@@ -151,7 +151,7 @@ AG-2026-0209-8432, v1.0b. https://github.com/[repository-url]
   year      = {2026},
   month     = {February},
   number    = {AG-2026-0209-8432},
-  version   = {1.0b},
+  version   = {3.0},
   type      = {Feasibility Study},
   note      = {First Draft}
 }
